@@ -1,1 +1,11 @@
 /* You can add global styles to this file, and also import other style files */
+.btn-navigation {
+  padding: 0.5rem;
+  background-image: linear-gradient(to right, #d434b0, #8029f8);
+  justify-content: center;
+  border-radius: 4px;
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+
+}

@@ -1,0 +1,41 @@
+<div class="wrapper-cart">
+  <h1>Create Product</h1>
+  <div
+    [formGroup]="product"
+    style="width: 70%; margin: auto; background: white; padding: 1rem; border-radius: 8px"
+  >
+    <div class="form-control">
+      <label for="name">Name:</label>
+      <div>
+        <input type="text" id="name" formControlName="name" />
+      </div>
+
+      @if (name?.hasError('required') && (name?.dirty || name?.touched)) {
+      <div style="color: red">Name is required</div>
+      }
+    </div>
+
+    <div class="form-control">
+      <label for="price">Price:</label>
+      <div>
+        <input type="text" id="price" formControlName="price" />
+      </div>
+
+      @if (price?.hasError('required') && (price?.dirty || price?.touched)) {
+      <div style="color: red">Price is required</div>
+      }
+    </div>
+    <div class="form-control">
+      <div>
+        <div
+          (click)="handleClickCreate()"
+          style="padding: 0.8rem; color: aliceblue; margin-top: 0.4rem"
+          class="btn-navigation"
+        >
+          Create Product
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<router-outlet></router-outlet>
